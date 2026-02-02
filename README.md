@@ -1,0 +1,1 @@
+# With-return-type-without-parameters
